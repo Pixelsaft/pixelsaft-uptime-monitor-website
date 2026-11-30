@@ -7,19 +7,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24460,
+      "total": 24481,
+      "successful": 24461,
       "since": 1752704487
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375690,
-        "lastCheck": 1764460074,
-        "checks": "zuu,29ou,4b1u,6gau,8buu,9opu,am7u,beku,c8mu,cw2u,delu,e4xu,ez8u,fl2u,g4nu,h0nu,hu0u,ilcu,j47u,jomu,kiru,l0ou,lnmu,miou,nctu,o16u,ok7u,p8uu,q39u,qm2u,r7ru,s0ou,svnu,thnu,u0ku,urtu,vl0u,w41u,wrhu,xplu,yivu,zhwu,10mbu,11aqu,11v9u,12ciu,133xu,13yju,14jbu,1545u,15w6u,16rbu,179du,17vyu,18ozu,19keu,1a8nu,1aqhu,1bg6u,1ca5u,1ctwu,1dfmu,1eb4u,1f58u,1fvdu,1gcxu,1gzsu,1hscu,1ic1u,1j0eu,1jt5u,1knou,1l7su,1lslu,1mjuu,1ne9u,1nwmu,1ok8u,1pc8u,1q6tu,1qs1u,1rbxu,1s4cu,1synu,1thnu,1u3uu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -2939,6 +2931,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -2950,19 +2950,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24466,
+      "total": 24481,
+      "successful": 24467,
       "since": 1752704488
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375690,
-        "lastCheck": 1764460075,
-        "checks": "zuu,29ou,4b1u,6gbu,8buu,9oqu,am7u,beku,c8nu,cw3u,delu,e4yu,ez8u,fl2u,g4nu,h0nu,hu0u,ildu,j47u,jonu,kisu,l0ou,lnnu,mipu,nctu,o16u,ok8u,p8uu,q3au,qm3u,r7ru,s0pu,svou,thnu,u0ku,uruu,vl0u,w41u,wriu,xplu,yivu,zhwu,10mbu,11aqu,11v9u,12ciu,133xu,13ynu,14jcu,1545u,15w6u,16rbu,179eu,17vyu,18ozu,19keu,1a8nu,1aqhu,1bg7u,1ca5u,1ctwu,1dfmu,1eb5u,1f58u,1fveu,1gcxu,1gztu,1hscu,1ic1u,1j0eu,1jt5u,1knpu,1l7su,1lslu,1mjvu,1ne9u,1nwmu,1ok8u,1pc8u,1q6tu,1qs1u,1rbyu,1s4du,1synu,1thnu,1u3vu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -5882,6 +5874,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -5893,19 +5893,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24465,
+      "total": 24481,
+      "successful": 24466,
       "since": 1752704488
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375691,
-        "lastCheck": 1764460075,
-        "checks": "zvu,29ou,4b2u,6gbu,8bvu,9oqu,am7u,belu,c8nu,cw3u,demu,e4yu,ez9u,fl2u,g4nu,h0nu,hu0u,ildu,j47u,jonu,kisu,l0pu,lnnu,mipu,nctu,o17u,ok8u,p8uu,q3au,qm3u,r7su,s0pu,svou,thnu,u0lu,uruu,vl0u,w41u,wriu,xplu,yivu,zhxu,10mcu,11aqu,11v9u,12cju,133yu,13you,14jcu,1546u,15w6u,16rbu,179eu,17vyu,18ozu,19kfu,1a8ou,1aqhu,1bg7u,1ca5u,1ctwu,1dfnu,1eb5u,1f58u,1fveu,1gcxu,1gztu,1hsdu,1ic2u,1j0eu,1jt6u,1knpu,1l7su,1lslu,1mjvu,1neau,1nwmu,1ok9u,1pc8u,1q6tu,1qs1u,1rbyu,1s4du,1synu,1thnu,1u3vu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -8825,6 +8817,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -8836,19 +8836,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24468,
+      "total": 24481,
+      "successful": 24469,
       "since": 1752704488
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375691,
-        "lastCheck": 1764460076,
-        "checks": "zvu,29pu,4b2u,6gbu,8bvu,9oqu,am8u,belu,c8nu,cw3u,demu,e4zu,ez9u,fl2u,g4ou,h0ou,hu1u,ileu,j48u,jonu,kisu,l0pu,lnnu,mipu,nctu,o17u,ok8u,p8uu,q3au,qm4u,r7su,s0pu,svou,thnu,u0lu,urvu,vl1u,w42u,wriu,xplu,yivu,zhxu,10mcu,11aru,11v9u,12cju,133yu,13ytu,14jcu,1546u,15w7u,16rcu,179fu,17vzu,18p0u,19kfu,1a8ou,1aqiu,1bg7u,1ca6u,1ctwu,1dfnu,1eb5u,1f58u,1fveu,1gcxu,1gztu,1hsdu,1ic2u,1j0fu,1jt6u,1knpu,1l7su,1lsmu,1mjvu,1neau,1nwnu,1ok9u,1pc9u,1q6tu,1qs2u,1rbzu,1s4eu,1syou,1thou,1u3wu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -11768,6 +11760,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -11779,19 +11779,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24466,
+      "total": 24481,
+      "successful": 24467,
       "since": 1752704489
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375691,
-        "lastCheck": 1764460076,
-        "checks": "zvu,29qu,4b2u,6gbu,8bvu,9oqu,am8u,belu,c8nu,cw4u,demu,e4zu,ez9u,fl2u,g4ou,h0ou,hu1u,ileu,j48u,jonu,kisu,l0pu,lnnu,mipu,ncuu,o17u,ok8u,p8uu,q3au,qm4u,r7su,s0pu,svou,thou,u0mu,urvu,vl1u,w42u,wrju,xpmu,yivu,zhxu,10mcu,11aru,11vau,12cju,133yu,13yuu,14jcu,1546u,15w7u,16rcu,179fu,17vzu,18p0u,19kfu,1a8ou,1aqiu,1bg7u,1ca6u,1ctxu,1dfnu,1eb6u,1f58u,1fveu,1gcyu,1gztu,1hsdu,1ic2u,1j0fu,1jt6u,1knqu,1l7tu,1lsnu,1mjvu,1neau,1nwnu,1ok9u,1pc9u,1q6tu,1qs2u,1rbzu,1s4eu,1syou,1thou,1u3wu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -14711,6 +14703,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -14722,19 +14722,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24466,
+      "total": 24481,
+      "successful": 24467,
       "since": 1752704489
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375691,
-        "lastCheck": 1764460076,
-        "checks": "zvu,29qu,4b2u,6gbu,8bwu,9oqu,am8u,bemu,c8ou,cw4u,demu,e4zu,ez9u,fl3u,g4ou,h0pu,hu1u,ileu,j49u,jonu,kisu,l0qu,lnnu,miqu,ncuu,o17u,ok9u,p8uu,q3au,qm4u,r7tu,s0pu,svou,thou,u0mu,urvu,vl1u,w42u,wrju,xpmu,yiwu,zhyu,10mdu,11aru,11vau,12cku,133yu,13yuu,14jcu,1546u,15w7u,16rcu,179fu,17vzu,18p0u,19kfu,1a8ou,1aqiu,1bg7u,1ca6u,1ctxu,1dfnu,1eb6u,1f59u,1fvfu,1gcyu,1gzuu,1hsdu,1ic2u,1j0fu,1jt6u,1knqu,1l7tu,1lsnu,1mjvu,1neau,1nwnu,1ok9u,1pc9u,1q6uu,1qs2u,1rbzu,1s4eu,1sypu,1thou,1u3wu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -17654,6 +17646,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -17665,19 +17665,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24466,
+      "total": 24481,
+      "successful": 24467,
       "since": 1752704489
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375691,
-        "lastCheck": 1764460076,
-        "checks": "zvu,29qu,4b2u,6gcu,8bwu,9oqu,am8u,bemu,c8ou,cw4u,denu,e4zu,ez9u,fl3u,g4ou,h0pu,hu1u,ileu,j49u,jonu,kitu,l0ru,lnnu,miqu,ncuu,o17u,ok9u,p8uu,q3au,qm4u,r7tu,s0pu,svou,thou,u0mu,urwu,vl1u,w42u,wrju,xpmu,yiwu,zhyu,10mdu,11aru,11vau,12cku,133yu,13yuu,14jdu,1546u,15w8u,16rcu,179fu,17vzu,18p0u,19kgu,1a8ou,1aqiu,1bg8u,1ca6u,1ctxu,1dfnu,1eb6u,1f59u,1fvfu,1gcyu,1gzuu,1hsdu,1ic2u,1j0fu,1jt6u,1knqu,1l7tu,1lsnu,1mjwu,1neau,1nwnu,1ok9u,1pc9u,1q6uu,1qs2u,1rbzu,1s4eu,1sypu,1thpu,1u3wu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -20597,6 +20589,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -20608,19 +20608,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24466,
+      "total": 24481,
+      "successful": 24467,
       "since": 1752704489
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375691,
-        "lastCheck": 1764460076,
-        "checks": "zvu,29qu,4b2u,6gcu,8bwu,9oqu,am8u,bemu,c8ou,cw4u,denu,e4zu,ez9u,fl3u,g4pu,h0pu,hu1u,ilfu,j49u,jonu,kitu,l0ru,lnou,miqu,ncuu,o17u,ok9u,p8vu,q3bu,qm4u,r7tu,s0qu,svou,thou,u0mu,urwu,vl1u,w43u,wrju,xpmu,yiwu,zhyu,10mdu,11asu,11vau,12cku,133yu,13yuu,14jdu,1546u,15w8u,16rcu,179fu,17vzu,18p0u,19kgu,1a8ou,1aqiu,1bg8u,1ca6u,1ctxu,1dfnu,1eb6u,1f59u,1fvfu,1gcyu,1gzuu,1hseu,1ic2u,1j0fu,1jt6u,1knqu,1l7tu,1lsnu,1mjwu,1neau,1nwou,1okau,1pc9u,1q6uu,1qs2u,1rbzu,1s4eu,1sypu,1thpu,1u3wu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -23540,6 +23532,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -23551,19 +23551,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24439,
+      "total": 24481,
+      "successful": 24440,
       "since": 1752704489
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375692,
-        "lastCheck": 1764460076,
-        "checks": "zwu,29qu,4b2u,6gcu,8bwu,9oqu,am8u,bemu,c8ou,cw4u,denu,e4zu,ezau,fl3u,g4pu,h0pu,hu1u,ilfu,j49u,joou,kitu,l0ru,lnou,miqu,ncuu,o17u,ok9u,p8vu,q3bu,qm4u,r7tu,s0qu,svpu,thou,u0ru,urwu,vl2u,w43u,wrju,xpmu,yixu,zhyu,10mdu,11asu,11vau,12cku,133yu,13yuu,14jdu,1547u,15w8u,16rdu,179gu,17vzu,18p0u,19kgu,1a8ou,1aqiu,1bg8u,1ca6u,1ctxu,1dfou,1eb6u,1f59u,1fvfu,1gcyu,1gzuu,1hseu,1ic3u,1j0fu,1jt6u,1knqu,1l7tu,1lsnu,1mjwu,1nebu,1nwou,1okau,1pc9u,1q6uu,1qs2u,1rbzu,1s4eu,1sypu,1thpu,1u3wu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -26483,6 +26475,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -26494,19 +26494,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24452,
+      "total": 24481,
+      "successful": 24453,
       "since": 1752704491
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375692,
-        "lastCheck": 1764460078,
-        "checks": "zwu,29su,4b4u,6gdu,8bxu,9oru,am9u,beou,c8qu,cw6u,deou,e50u,ezbu,fl4u,g4qu,h0qu,hu2u,ilgu,j4au,jopu,kiuu,l0tu,lnpu,miru,ncvu,o18u,okbu,p8wu,q3cu,qm5u,r7vu,s0ru,svqu,thpu,u0su,urxu,vl2u,w45u,wrlu,xpou,yiyu,zhzu,10meu,11auu,11vcu,12clu,1340u,13yzu,14jfu,1547u,15w9u,16reu,179hu,17w1u,18p2u,19khu,1a8qu,1aqju,1bg9u,1ca7u,1ctzu,1dfpu,1eb8u,1f5au,1fvhu,1gczu,1gzwu,1hsfu,1ic3u,1j0hu,1jt8u,1knru,1l7uu,1lsou,1mjxu,1nedu,1nwpu,1okbu,1pcau,1q6vu,1qs3u,1rc1u,1s4gu,1syqu,1thqu,1u3yu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -29426,6 +29418,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -29437,19 +29437,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24480,
+      "total": 24481,
+      "successful": 24481,
       "since": 1752704491
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375693,
-        "lastCheck": 1764460078,
-        "checks": "zxu,29su,4b4u,6gdu,8bxu,9osu,amau,beou,c8qu,cw6u,deou,e51u,ezbu,fl4u,g4qu,h0ru,hu2u,ilhu,j4bu,jopu,kiuu,l0tu,lnqu,misu,ncwu,o18u,okcu,p8wu,q3cu,qm6u,r7wu,s0ru,svqu,thqu,u0su,uryu,vl3u,w45u,wrlu,xpou,yiyu,zi0u,10meu,11auu,11vcu,12clu,1340u,13yzu,14jfu,1548u,15wau,16rfu,179hu,17w1u,18p2u,19khu,1a8ru,1aqju,1bg9u,1ca7u,1ctzu,1dfpu,1eb8u,1f5au,1fviu,1gczu,1gzxu,1hsgu,1ic3u,1j0hu,1jt8u,1knru,1l7uu,1lsou,1mjxu,1nedu,1nwpu,1okbu,1pcau,1q6wu,1qs4u,1rc1u,1s4gu,1syru,1thqu,1u3yu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -32369,6 +32361,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -32380,19 +32380,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24480,
+      "total": 24481,
+      "successful": 24481,
       "since": 1752704491
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375693,
-        "lastCheck": 1764460078,
-        "checks": "zxu,29su,4b4u,6geu,8byu,9otu,ambu,bepu,c8ru,cw6u,depu,e51u,ezbu,fl5u,g4ru,h0ru,hu2u,ilhu,j4bu,joqu,kiuu,l0tu,lnqu,mitu,ncwu,o19u,okcu,p8wu,q3cu,qm6u,r7wu,s0ru,svqu,thqu,u0tu,urzu,vl3u,w45u,wrlu,xppu,yizu,zi0u,10mfu,11avu,11vcu,12cmu,1341u,13z0u,14jfu,1548u,15wbu,16rgu,179iu,17w1u,18p3u,19khu,1a8ru,1aqku,1bgau,1ca8u,1ctzu,1dfpu,1eb8u,1f5au,1fviu,1gd0u,1gzxu,1hsgu,1ic4u,1j0hu,1jt8u,1knsu,1l7vu,1lspu,1mjxu,1nedu,1nwpu,1okbu,1pcau,1q6xu,1qs4u,1rc1u,1s4hu,1syru,1thqu,1u3yu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -35312,6 +35304,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -35323,19 +35323,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24473,
+      "total": 24481,
+      "successful": 24474,
       "since": 1752704491
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375693,
-        "lastCheck": 1764460078,
-        "checks": "zxu,29su,4b5u,6geu,8byu,9otu,ambu,bequ,c8ru,cw6u,depu,e52u,ezcu,fl6u,g4ru,h0ru,hu3u,ilhu,j4bu,joru,kiuu,l0tu,lnru,mitu,ncxu,o19u,okdu,p8wu,q3du,qm6u,r7wu,s0ru,svru,thqu,u0tu,urzu,vl3u,w46u,wrlu,xppu,yizu,zi1u,10mfu,11avu,11vcu,12cmu,1342u,13z0u,14jfu,1548u,15wbu,16rgu,179ju,17w2u,18p3u,19khu,1a8ru,1aqku,1bgau,1ca8u,1cu0u,1dfqu,1eb8u,1f5bu,1fvju,1gd0u,1gzyu,1hsgu,1ic4u,1j0hu,1jt8u,1knsu,1l7vu,1lspu,1mjxu,1neeu,1nwqu,1okbu,1pcbu,1q6xu,1qs4u,1rc1u,1s4hu,1syru,1thqu,1u3yu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -38255,6 +38247,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   },
@@ -38266,19 +38266,11 @@
       "timeout": 5
     },
     "allTime": {
-      "total": 24480,
-      "successful": 24480,
+      "total": 24481,
+      "successful": 24481,
       "since": 1752704492
     },
     "history": [
-      {
-        "date": "2025-11-29",
-        "total": 86,
-        "successful": 86,
-        "firstCheck": 1764375693,
-        "lastCheck": 1764460078,
-        "checks": "zxu,29tu,4b5u,6geu,8byu,9otu,amcu,beru,c8ru,cw6u,depu,e52u,ezcu,fl6u,g4ru,h0ru,hu3u,ilhu,j4cu,joru,kiuu,l0tu,lnru,mitu,ncxu,o19u,okeu,p8xu,q3du,qm6u,r7wu,s0ru,svsu,thqu,u0tu,us0u,vl3u,w46u,wrlu,xpqu,yizu,zi2u,10mfu,11awu,11vdu,12cmu,1342u,13z0u,14jgu,1548u,15wbu,16rgu,179ku,17w2u,18p4u,19khu,1a8su,1aqku,1bgau,1ca8u,1cu0u,1dfqu,1eb8u,1f5bu,1fvju,1gd1u,1gzyu,1hsgu,1ic4u,1j0iu,1jt8u,1knsu,1l7vu,1lspu,1mjyu,1neeu,1nwqu,1okcu,1pcbu,1q6xu,1qs4u,1rc1u,1s4iu,1syru,1thru,1u3yu"
-      },
       {
         "date": "2025-11-30",
         "total": 85,
@@ -41198,6 +41190,14 @@
         "firstCheck": 1795918500,
         "lastCheck": 1795977900,
         "checks": "690u,tv0u,1g30u"
+      },
+      {
+        "date": "2026-11-30",
+        "total": 1,
+        "successful": 1,
+        "firstCheck": 1796000400,
+        "lastCheck": 1796000400,
+        "checks": "2s0u"
       }
     ]
   }
