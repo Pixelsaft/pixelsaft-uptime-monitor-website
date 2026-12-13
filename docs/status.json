@@ -8,29 +8,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 378
+      "lastCheck": 1797183000,
+      "lastResultDuration": 219
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24487,
+        "total": 24508,
+        "successful": 24488,
         "uptime": 99.918,
         "since": 1752704487,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11783,
-        "uptime": 99.873,
-        "since": 1765594800
+        "total": 11743,
+        "successful": 11728,
+        "uptime": 99.872,
+        "since": 1765647000
       }
     }
   },
@@ -43,29 +43,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 118
+      "lastCheck": 1797183000,
+      "lastResultDuration": 100
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24493,
+        "total": 24508,
+        "successful": 24494,
         "uptime": 99.943,
         "since": 1752704488,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11786,
+        "total": 11743,
+        "successful": 11731,
         "uptime": 99.898,
-        "since": 1765594800
+        "since": 1765647000
       }
     }
   },
@@ -78,29 +78,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 122
+      "lastCheck": 1797183000,
+      "lastResultDuration": 103
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24492,
+        "total": 24508,
+        "successful": 24493,
         "uptime": 99.939,
         "since": 1752704488,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11783,
-        "uptime": 99.873,
-        "since": 1765594800
+        "total": 11743,
+        "successful": 11728,
+        "uptime": 99.872,
+        "since": 1765647000
       }
     }
   },
@@ -113,29 +113,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 117
+      "lastCheck": 1797183000,
+      "lastResultDuration": 100
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24495,
+        "total": 24508,
+        "successful": 24496,
         "uptime": 99.951,
         "since": 1752704488,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11786,
+        "total": 11743,
+        "successful": 11731,
         "uptime": 99.898,
-        "since": 1765594800
+        "since": 1765647000
       }
     }
   },
@@ -148,29 +148,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 127
+      "lastCheck": 1797183000,
+      "lastResultDuration": 102
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24493,
+        "total": 24508,
+        "successful": 24494,
         "uptime": 99.943,
         "since": 1752704489,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11784,
+        "total": 11743,
+        "successful": 11729,
         "uptime": 99.881,
-        "since": 1765594800
+        "since": 1765647000
       }
     }
   },
@@ -183,29 +183,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 125
+      "lastCheck": 1797183000,
+      "lastResultDuration": 107
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24493,
+        "total": 24508,
+        "successful": 24494,
         "uptime": 99.943,
         "since": 1752704489,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11784,
+        "total": 11743,
+        "successful": 11729,
         "uptime": 99.881,
-        "since": 1765594800
+        "since": 1765647000
       }
     }
   },
@@ -218,29 +218,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 113
+      "lastCheck": 1797183000,
+      "lastResultDuration": 99
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24493,
+        "total": 24508,
+        "successful": 24494,
         "uptime": 99.943,
         "since": 1752704489,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11784,
+        "total": 11743,
+        "successful": 11729,
         "uptime": 99.881,
-        "since": 1765594800
+        "since": 1765647000
       }
     }
   },
@@ -253,29 +253,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 122
+      "lastCheck": 1797183000,
+      "lastResultDuration": 99
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24493,
+        "total": 24508,
+        "successful": 24494,
         "uptime": 99.943,
         "since": 1752704489,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11784,
+        "total": 11743,
+        "successful": 11729,
         "uptime": 99.881,
-        "since": 1765594800
+        "since": 1765647000
       }
     }
   },
@@ -288,29 +288,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 134
+      "lastCheck": 1797183000,
+      "lastResultDuration": 119
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24465,
+        "total": 24508,
+        "successful": 24466,
         "uptime": 99.829,
         "since": 1752704489,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 81,
         "uptime": 98.78,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11756,
-        "uptime": 99.644,
-        "since": 1765594800
+        "total": 11743,
+        "successful": 11701,
+        "uptime": 99.642,
+        "since": 1765647000
       }
     }
   },
@@ -323,29 +323,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 1201
+      "lastCheck": 1797183000,
+      "lastResultDuration": 635
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24479,
+        "total": 24508,
+        "successful": 24480,
         "uptime": 99.886,
         "since": 1752704491,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11772,
-        "uptime": 99.78,
-        "since": 1765594800
+        "total": 11743,
+        "successful": 11717,
+        "uptime": 99.779,
+        "since": 1765647000
       }
     }
   },
@@ -358,29 +358,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 170
+      "lastCheck": 1797183000,
+      "lastResultDuration": 146
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24507,
+        "total": 24508,
+        "successful": 24508,
         "uptime": 100,
         "since": 1752704491,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11798,
+        "total": 11743,
+        "successful": 11743,
         "uptime": 100,
-        "since": 1765594800
+        "since": 1765647000
       }
     }
   },
@@ -393,29 +393,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 160
+      "lastCheck": 1797183000,
+      "lastResultDuration": 150
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24507,
+        "total": 24508,
+        "successful": 24508,
         "uptime": 100,
         "since": 1752704491,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11798,
+        "total": 11743,
+        "successful": 11743,
         "uptime": 100,
-        "since": 1765594800
+        "since": 1765647000
       }
     }
   },
@@ -428,29 +428,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 127
+      "lastCheck": 1797183000,
+      "lastResultDuration": 156
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24500,
+        "total": 24508,
+        "successful": 24501,
         "uptime": 99.971,
         "since": 1752704491,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11791,
-        "uptime": 99.941,
-        "since": 1765594800
+        "total": 11743,
+        "successful": 11736,
+        "uptime": 99.94,
+        "since": 1765647000
       }
     }
   },
@@ -463,29 +463,29 @@
     },
     "status": {
       "isUp": true,
-      "lastCheck": 1797130800,
-      "lastResultDuration": 41
+      "lastCheck": 1797183000,
+      "lastResultDuration": 116
     },
     "stats": {
       "allTime": {
-        "total": 24507,
-        "successful": 24507,
+        "total": 24508,
+        "successful": 24508,
         "uptime": 100,
         "since": 1752704492,
-        "expected": 49362,
-        "coverage": 49.648
+        "expected": 49420,
+        "coverage": 49.591
       },
       "30d": {
         "total": 82,
         "successful": 82,
         "uptime": 100,
-        "since": 1794538800
+        "since": 1794591000
       },
       "365d": {
-        "total": 11798,
-        "successful": 11798,
+        "total": 11743,
+        "successful": 11743,
         "uptime": 100,
-        "since": 1765594800
+        "since": 1765647000
       }
     }
   }
